@@ -1,0 +1,19 @@
+name: flutter_maps_example
+description: Example app demonstrating flutter_maps_package features.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_maps_package:
+    path: ../
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.0
+
+flutter:
+  uses-material-design: true

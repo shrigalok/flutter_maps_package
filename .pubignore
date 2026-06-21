@@ -1,0 +1,10 @@
+# Exclude build artifacts
+build/
+.dart_tool/
+
+# Exclude example app native directories (large and unnecessary for pub.dev)
+example/android/
+example/ios/
+example/build/
+example/.dart_tool/
+example/pubspec.lock

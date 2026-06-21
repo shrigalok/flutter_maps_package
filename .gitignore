@@ -1,0 +1,44 @@
+# Dart/Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+
+# Android
+example/android/.gradle/
+example/android/app/build/
+example/android/local.properties
+example/android/key.properties
+
+# iOS
+example/ios/Pods/
+example/ios/.symlinks/
+example/ios/Flutter/App.framework
+example/ios/Flutter/Flutter.framework
+example/ios/Flutter/Flutter.podspec
+example/ios/Flutter/Generated.xcconfig
+example/ios/Flutter/ephemeral/
+example/ios/Flutter/app.flx
+example/ios/Flutter/app.zip
+example/ios/ServiceDefinitions.json
+example/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+example/macos/Flutter/GeneratedPluginRegistrant.swift
+example/macos/Flutter/ephemeral/
+
+# Pub
+.pub-cache/
+.pub/
+pubspec.lock
+example/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Credentials / secrets — never commit real API keys
+# (example files use placeholder strings)
